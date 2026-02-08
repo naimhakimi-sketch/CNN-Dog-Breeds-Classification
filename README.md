@@ -147,7 +147,7 @@ The notebook generates comprehensive visualizations:
 ```bash
 pip install tensorflow numpy matplotlib scikit-learn pillow selenium requests
 ```
-
+<!--
 ### Running the Project
 
 1. **Data Collection** (Optional - if you want to collect fresh data)
@@ -172,7 +172,7 @@ pip install tensorflow numpy matplotlib scikit-learn pillow selenium requests
    - View accuracy and loss plots
    - Analyze confusion matrices
    - Compare training times
-
+-->
 ## 💾 Model Saving
 
 Trained models are saved in two formats:
